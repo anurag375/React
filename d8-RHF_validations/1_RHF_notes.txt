@@ -1,0 +1,23 @@
+
+
+We want to get several tools from useForm().
+Think of it like:
+
+useForm()
+   ↓
+gives us tools
+   ↓
+register
+handleSubmit
+reset
+errors
+...
+
+So we use destructuring:
+
+
+| Tool           | Purpose                                  |
+| -------------- | ---------------------------------------- |
+| `register`     | Connects an `<input>` to React Hook Form |
+| `handleSubmit` | Handles form submission + validation     |
+| `reset`        | Clears the form                          |
